@@ -1,0 +1,284 @@
+/* src/components/css/Edukasi.css */
+.edukasi-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e0e0e0;
+  min-height: 80vh;
+  margin-top: 1rem;
+}
+
+.edukasi-container h2 {
+  color: #27ae60;
+  border-bottom: 3px solid #27ae60;
+  padding-bottom: 10px;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.edukasi-container > p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+/* Grid Layout untuk Artikel */
+.artikel-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Card Artikel */
+.artikel-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.artikel-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #27ae60, #2ecc71);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.artikel-card:hover::before {
+  transform: scaleX(1);
+}
+
+.artikel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-color: #27ae60;
+}
+
+/* Kategori Tag */
+.kategori-tag {
+  display: inline-block;
+  background: linear-gradient(135deg, #d4f8e3, #e8f5e9);
+  color: #218838;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+  border: 1px solid #c8e6c9;
+}
+
+.artikel-card h3 {
+  color: #2c3e50;
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+.ringkasan {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+/* Konten List */
+.konten-list {
+  padding-left: 20px;
+  margin: 15px 0;
+  color: #444;
+  flex-grow: 1;
+}
+
+.konten-list li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  font-size: 0.9rem;
+}
+
+/* Video Link - Perbaikan Alignment */
+.video-link-container {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.video-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #27ae60;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border: 2px solid #27ae60;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  background: white;
+  font-size: 0.9rem;
+}
+
+.video-link:hover {
+  background: #27ae60;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+/* Modal Content */
+.modal-content {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #f8f9fa;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 1001;
+}
+
+.modal-close:hover {
+  background: #e9ecef;
+  transform: rotate(90deg);
+}
+
+.modal-kategori {
+  background: linear-gradient(135deg, #d4f8e3, #e8f5e9);
+  color: #218838;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.modal-title {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+.modal-ringkasan {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.modal-konten {
+  color: #444;
+  line-height: 1.6;
+}
+
+.modal-konten ul {
+  padding-left: 20px;
+  margin-bottom: 1.5rem;
+}
+
+.modal-konten li {
+  margin-bottom: 0.5rem;
+}
+
+.modal-video {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .edukasi-container {
+    padding: 1.5rem;
+  }
+
+  .artikel-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .artikel-card {
+    padding: 15px;
+  }
+
+  .modal-content {
+    padding: 1.5rem;
+    width: 95%;
+  }
+
+  .modal-title {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .edukasi-container {
+    padding: 1rem;
+  }
+
+  .edukasi-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .artikel-card {
+    padding: 12px;
+  }
+
+  .modal-content {
+    padding: 1rem;
+  }
+}

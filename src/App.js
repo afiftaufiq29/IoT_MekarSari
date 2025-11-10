@@ -1,23 +1,40 @@
-import logo from './logo.svg';
+// src/App.js
+import React, { useState, useEffect } from 'react';
+import Edukasi from './components/Edukasi';
+import Monitoring from './components/Monitoring';
+import Navbar from './components/Navbar';
 import './App.css';
 
 function App() {
+  const [currentPage, setCurrentPage] = useState('monitoring');
+
+  // Update document title berdasarkan halaman aktif
+  useEffect(() => {
+    const pageTitles = {
+      monitoring: 'Dashboard Monitoring - Smart Farming Desa',
+      edukasi: 'Pusat Edukasi - Smart Farming Desa'
+    };
+    
+    document.title = pageTitles[currentPage] || 'Smart Farming Desa';
+  }, [currentPage]);
+
+  const renderPage = () => {
+    switch (currentPage) {
+      case 'monitoring':
+        return <Monitoring />;
+      case 'edukasi':
+        return <Edukasi />;
+      default:
+        return <Monitoring />;
+    }
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Navbar currentPage={currentPage} setCurrentPage={setCurrentPage} />
+      <main>
+        {renderPage()}
+      </main>
     </div>
   );
 }

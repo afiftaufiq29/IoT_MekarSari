@@ -1,0 +1,62 @@
+/* src/components/css/BlurBackdrop.css */
+.blur-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.blur-backdrop.modal-enter {
+  opacity: 0;
+}
+
+.blur-backdrop.modal-enter-active {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.blur-backdrop.modal-exit {
+  opacity: 1;
+}
+
+.blur-backdrop.modal-exit-active {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0px);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(8px);
+  }
+}
+
+/* Untuk browser yang tidak support backdrop-filter */
+@supports not (backdrop-filter: blur(8px)) {
+  .blur-backdrop {
+    background: rgba(0, 0, 0, 0.8);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blur-backdrop {
+    padding: 10px;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+}

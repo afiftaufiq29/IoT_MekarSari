@@ -1,38 +1,46 @@
+/* src/App.css */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
+
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background-color: #f8f9fa; /* Background abu-abu sangat muda untuk seluruh app */
 }
 
-.App-link {
-  color: #61dafb;
+/* Main Content - Tambahkan padding atas */
+main {
+  padding: 2rem 2rem 2rem 2rem; /* Top, Right, Bottom, Left */
+  max-width: 1400px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease-in;
+  min-height: calc(
+    100vh - 80px
+  ); /* Pastikan konten memenuhi tinggi viewport dikurangi navbar */
 }
 
-@keyframes App-logo-spin {
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(20px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  main {
+    padding: 1.5rem 1rem 1rem 1rem; /* Kurangi padding di mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 1rem 0.75rem 0.75rem 0.75rem;
   }
 }

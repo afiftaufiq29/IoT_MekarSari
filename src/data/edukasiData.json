@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "judul": "Panduan Dasar: Mengenal Kelembaban Tanah",
+    "kategori": "Pengetahuan Dasar",
+    "ringkasan": "Memahami seberapa basah atau kering tanah Anda adalah kunci. Angka ideal bervariasi per tanaman!",
+    "konten_lengkap": [
+      "Kelembaban tanah diukur dengan sensor. Angka tinggi (70-100%) berarti tanah basah/jenuh.",
+      "Angka rendah (0-30%) berarti tanah kering dan tanaman butuh air.",
+      "Untuk tanaman seperti Padi, tanah harus selalu di atas 60%.",
+      "Untuk Cabai, biarkan kering sedikit (30-50%) sebelum disiram lagi.",
+      "Monitor kelembaban secara berkala untuk hasil optimal."
+    ],
+    "tautan_video": "https://youtu.be/contoh-video-kelembaban"
+  },
+  {
+    "id": 2,
+    "judul": "Tips Praktis: Membuat Pupuk Kompos Sederhana",
+    "kategori": "Tips Pertanian",
+    "ringkasan": "Menggunakan bahan sisa dapur dan kebun untuk menyuburkan tanah Anda.",
+    "konten_lengkap": [
+      "Kumpulkan sampah organik (daun kering, sisa buah, kotoran ternak).",
+      "Buat tumpukan di tempat teduh, balik setiap 1-2 minggu.",
+      "Jaga kelembaban tumpukan kompos.",
+      "Kompos siap digunakan setelah 2-3 bulan.",
+      "Gunakan kompos sebagai pupuk alami untuk tanaman."
+    ],
+    "tautan_video": "https://youtu.be/contoh-video-kompos"
+  },
+  {
+    "id": 3,
+    "judul": "Teknik Pemupukan yang Efektif",
+    "kategori": "Pemupukan",
+    "ringkasan": "Pemupukan yang tepat dapat meningkatkan hasil panen hingga 40%.",
+    "konten_lengkap": [
+      "Kenali jenis tanah dan kebutuhan nutrisi tanaman",
+      "Gunakan pupuk organik dan anorganik secara seimbang",
+      "Pupuk pada pagi atau sore hari untuk menghindari penguapan",
+      "Siram setelah pemupukan untuk membantu penyerapan",
+      "Monitor pertumbuhan tanaman setelah pemupukan"
+    ],
+    "tautan_video": "https://youtu.be/contoh-video-pemupukan"
+  },
+  {
+    "id": 4,
+    "judul": "Pengendalian Hama Alami",
+    "kategori": "Pengendalian Hama",
+    "ringkasan": "Kendalikan hama tanpa bahan kimia berbahaya untuk lingkungan.",
+    "konten_lengkap": [
+      "Gunakan pestisida alami dari daun mimba atau tembakau",
+      "Tanam tanaman pengusir hama seperti marigold",
+      "Gunakan perangkap feromon untuk hama tertentu",
+      "Lakukan rotasi tanaman untuk memutus siklus hama",
+      "Jaga kebersihan kebun dari gulma dan sisa tanaman"
+    ],
+    "tautan_video": "https://youtu.be/contoh-video-hama"
+  },
+  {
+    "id": 5,
+    "judul": "Irigasi Tetes untuk Efisiensi Air",
+    "kategori": "Teknologi Irigasi",
+    "ringkasan": "Hemat air hingga 60% dengan sistem irigasi tetes yang tepat.",
+    "konten_lengkap": [
+      "Sistem irigasi tetes mengalirkan air langsung ke akar",
+      "Efisiensi air mencapai 60-70% dibanding penyiraman manual",
+      "Cocok untuk daerah dengan pasokan air terbatas",
+      "Dapat dikombinasikan dengan sistem otomatis",
+      "Perawatan rutin diperlukan untuk mencegah penyumbatan"
+    ],
+    "tautan_video": "https://youtu.be/contoh-video-irigasi"
+  },
+  {
+    "id": 6,
+    "judul": "Budidaya Cabai Rawit Organik",
+    "kategori": "Budidaya Tanaman",
+    "ringkasan": "Hasil maksimal dengan teknik budidaya cabai rawit secara organik.",
+    "konten_lengkap": [
+      "Pilih bibit cabai rawit yang berkualitas unggul",
+      "Siapkan media tanam dengan kompos dan sekam padi",
+      "Jarak tanam ideal 50x60 cm untuk sirkulasi udara",
+      "Pemupukan dilakukan 3 kali selama masa tanam",
+      "Panen pertama dapat dilakukan 75-85 hari setelah tanam"
+    ],
+    "tautan_video": null
+  }
+]
